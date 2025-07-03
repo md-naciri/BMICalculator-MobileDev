@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.BMICalculator" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#14B8A6</item>
+        <item name="colorPrimaryDark">#0F766E</item>
+        <item name="colorAccent">#22C55E</item>
+    </style>
+
+    <style name="Theme.BMICalculator" parent="Base.Theme.BMICalculator" />
+</resources>
